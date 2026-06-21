@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="time-warning">
+        <img src="gifs/timer.gif" alt="Timer">
+    </div>
+
+    <div class="container">
+        <h1>Todo List</h1>
+
+        <form id="todo-form">
+            <input
+                type="text"
+                id="todo-input"
+                placeholder="What do you want to do?"
+            >
+            <button id="todo-button" type="submit">Add Task</button>
+        </form>
+
+        <div class="filters">
+            <div class="filters">
+           <button type="button" id="all-btn">All</button>
+           <button type="button" id="active-btn">Active</button>
+           <button type="button" id="completed-btn">Completed</button>
+           <button type="button" id="clear-all-btn">Clear All</button>
+</div>
+        </div>
+
+        <p id="task-count">0 tasks remaining</p>
+
+        <div id="todo-list"></div>
+        
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
